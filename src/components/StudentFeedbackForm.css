@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #c3ecf9, #d6c1f5); /* light blue to lavender */
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.feedback-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.feedback-form {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 14px;
+  margin-top: 50px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feedback-form:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.form-title {
+  background: linear-gradient(135deg, #6a1b9a, #8e24aa); /* purple gradient */
+  color: white;
+  text-align: center;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 22px;
+  margin-bottom: 25px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+  color: #222; /* darker text for contrast */
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 18px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  border-color: #6a1b9a; /* match gradient */
+  box-shadow: 0 0 5px rgba(106, 27, 154, 0.4);
+  outline: none;
+}
+
+textarea {
+  resize: none;
+  height: 90px;
+}
+
+.submit-btn, .reset-btn {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.submit-btn {
+  background-color: #8e24aa; /* purple button */
+}
+
+.submit-btn:hover {
+  background-color: #6a1b9a;
+}
+
+.reset-btn {
+  background-color: #ff5252; /* reddish button */
+}
+
+.reset-btn:hover {
+  background-color: #e53935;
+}
+
+.thankyou-box {
+  background: white;
+  margin-top: 70px;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  max-width: 420px;
+  color: #222;
+  font-weight: 500;
+}
